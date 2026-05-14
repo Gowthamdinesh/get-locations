@@ -1,0 +1,75 @@
+
+#mapform{
+   
+    background-color: khaki;
+    border: 2px solid gainsboro;
+    padding-bottom: 5px;
+    border-radius: 15px;
+    height: 240px;
+    width: 1338px;
+    
+}
+#lis{
+    list-style-type: none;
+    height: 40px;
+    
+}
+#gb{
+    margin-top: 10px;
+    margin-bottom: 10px;
+    background-color: rgb(25, 131, 252);
+    color: white;
+    border: none;
+    border-radius: 20px;
+    padding: 7px 10px;
+    font-size: 16px;
+    text-transform: capitalize;
+    display: none;
+
+}
+
+#mapform>h2{
+    background-color:rgba(255, 166, 0, 0.473);
+    width: 350px;
+    height: 40px;
+    padding-top: 8px;
+    text-align: center; 
+    text-transform: capitalize;
+    margin-left:500px;
+    border: 2px solid tomato;
+    border-radius: 10px;
+}
+.sch{
+    
+    height: 35px;
+    width: 650px;
+    border-radius: 20px;
+    margin-left: 375px;
+}
+#loc{
+    background-color: white;
+    height: 30px;
+    padding-left: 8px;
+    width: 450px;
+    font-size: 18px;
+    padding-top: 3px; 
+    margin-left: 0%;
+    border: 2px solid rgb(241, 201, 125);
+    border-radius: 16px;
+    outline: none;
+    margin-right: 2px;
+}
+.btn{
+    font-size: 22px;
+    height: 35px;
+    width: 140px;
+    border: 2px solid green;
+    border-radius: 17px;
+    color: white;
+    background-color: rgb(106, 170, 11);
+}
+#iframe{
+    margin-top: 50px;
+    width: 900px;
+    height: 300px;
+}

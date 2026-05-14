@@ -1,0 +1,43 @@
+{
+  "name": "Task6",
+  "version": "1.0.0",
+  "description": "A simple CAP project.",
+  "dependencies": {
+    "@cap-js/hana": "^2.7.0",
+    "@sap/approuter": "^21.2.0",
+    "@sap/cds": "^9.8.4",
+    "@sap/cds-dk": "^9.8.2",
+    "@sap/xssec": "^4.13.0",
+    "axios": "^1.13.6",
+    "express": "^4"
+  },
+  "devDependencies": {
+    "@cap-js/sqlite": "^2.2.0",
+    "@sap/cds-dk": "^9",
+    "cds-plugin-ui5": "^0.13.0"
+  },
+  "scripts": {
+    "start": "cds-serve",
+    "watch-getlocations": "cds watch --open getmap.getlocations/index.html?sap-ui-xx-viewCache=false --livereload false"
+  },
+  "private": true,
+  "sapux": [],
+  "workspaces": [
+    "app/*"
+  ],
+  "cds": {
+    "server": {
+      "index": true
+    },
+    "requires": {
+      "db": {
+        "[production]": {
+          "kind": "hana"
+        }
+      },
+      "[production]": {
+        "auth": "dummy"
+      }
+    }
+  }
+}
